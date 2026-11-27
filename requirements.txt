@@ -1,0 +1,2 @@
+# Standard-library starter labs require no external packages.
+# Optional future modules: pyspark, pandas, delta-spark (pin versions to your runtime).

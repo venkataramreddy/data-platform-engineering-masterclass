@@ -1,0 +1,8 @@
+flowchart TD
+ A[SQL Server / CSV / API] --> B[Bronze Delta]
+ B --> C[Silver: validate / deduplicate]
+ C --> D[Gold: business metrics]
+ D --> E[Databricks SQL Warehouse]
+ E --> F[Power BI semantic model]
+ F --> G[DAX reports]
+ H[Git + CI/CD + monitoring + Unity Catalog] -.-> C
